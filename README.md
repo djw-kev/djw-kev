@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,7&height=210&section=header&text=Hi,%20I'm%20Dai%20Junwei&fontSize=42&fontAlignY=38&animation=twinkling&theme=tokyonight" width="100%" />
 
 <!-- 动态打字机效果：科技感极客命令行 -->
-<a href="https://github.com/djw20040928-create">
+<a href="https://github.com/djw-kev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=750&height=50&lines=Agentic+Workflow+%26+Distributed+State+Machines;Enterprise+RAG+Engine+%26+Financial+Hallucination+Control;High-Fidelity+Persona+Cloning+under+8C16G+Constraint;Algorithmic+Quant+Terminal+%26+Computer+Vision+Pipelines" alt="Typing SVG" />
 </a>
 
